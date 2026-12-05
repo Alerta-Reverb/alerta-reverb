@@ -1,7 +1,17 @@
 {
   "aviso_error_enviado": false,
+  "chat_id": 1574739838,
   "errores_seguidos": 0,
-  "iniciadas": [],
+  "iniciadas": [
+    "Gibson ES-335 60s Cherry"
+  ],
+  "problemas_avisados": "",
   "ultima_revision_dia": "2026-12-05",
-  "vistos": {}
+  "vistos": {
+    "Gibson ES-335 60s Cherry::103712778": 2600.0,
+    "Gibson ES-335 60s Cherry::104113074": 2499.0,
+    "Gibson ES-335 60s Cherry::105038605": 2600.0,
+    "Gibson ES-335 60s Cherry::105184551": 2500.0,
+    "Gibson ES-335 60s Cherry::97105319": 2495.0
+  }
 }
